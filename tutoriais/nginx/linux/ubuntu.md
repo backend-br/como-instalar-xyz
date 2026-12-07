@@ -173,4 +173,4 @@ Commercial support is available at
 ## Referências
 
 - [Um gerador de configuração para diversos usos particulares](https://www.digitalocean.com/community/tools/nginx)
-- [Documentação oficial do Nginx](https://docs.nginx.com/)
+- [Documentação oficial do Nginx](https://nginx.org/en/docs/)
